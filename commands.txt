@@ -1,0 +1,6 @@
+minikube start 
+
+(downloaded the zip)
+
+minikube status
+
