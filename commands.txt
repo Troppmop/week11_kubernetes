@@ -12,10 +12,13 @@ git checkout -b dockerfile
 
 cd streamlit_minikube_app-main
 
-docker build -t sl_mk .
+docker build -t dovidtroppe/sl_mk:v1 .
 
-docker run -p 8080:8080 -t sl_mk
+docker run -p 8080:8080 sl_mk
 
 docker container ls
 
+docker login
 
+docker push dovidtroppe/sl_mk:v1
+ 
