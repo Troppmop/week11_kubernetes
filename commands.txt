@@ -4,3 +4,13 @@ minikube start
 
 minikube status
 
+git add .
+
+git commit -m "environment init"
+
+git checkout -b dockerfile
+
+cd streamlit_minikube_app-main
+
+docker build -t sl_mk .
+
