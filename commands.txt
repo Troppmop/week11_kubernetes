@@ -1,8 +1,7 @@
-minikube start 
+ 
 
 (downloaded the zip)
 
-minikube status
 
 git add .
 
@@ -24,3 +23,18 @@ docker push dovidtroppe/sl_mk:v1
 
 git checkout -b pod
  
+kubectl apply -f pod.yaml
+
+kubectl get pods
+
+git checkout -b service
+
+kubectl apply -f service.yaml
+
+kubectl get services
+
+kubectl logs slmk
+
+minikube start slmk
+
+
