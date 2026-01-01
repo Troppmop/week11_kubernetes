@@ -37,4 +37,6 @@ kubectl logs slmk
 
 minikube start slmk
 
+git checkout main
 
+git merge dockerfile pod service
