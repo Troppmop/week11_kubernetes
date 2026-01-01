@@ -16,3 +16,6 @@ docker build -t sl_mk .
 
 docker run -p 8080:8080 -t sl_mk
 
+docker container ls
+
+
