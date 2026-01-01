@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: Pod
+metadata:
+    name: sl_mk
+spec:
+    containers:
+    - name: sl_mk
+      image: dovidtroppe/sl_mk:v1
+      ports:
+        - containerPort: 8080

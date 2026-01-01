@@ -21,4 +21,6 @@ docker container ls
 docker login
 
 docker push dovidtroppe/sl_mk:v1
+
+git checkout -b pod
  
